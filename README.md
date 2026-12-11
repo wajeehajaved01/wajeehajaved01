@@ -1,55 +1,79 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Wajeeha%20Javed&fontSize=52&fontColor=e0f7ff&animation=fadeIn&fontAlignY=38&desc=calm%20on%20the%20surface%20%C2%B7%20vast%20underneath&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,50:38BDF8,100:BAE6FD&height=220&section=header&text=Wajeeha%20Javed&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=The%20sea%20is%20wearing%20diamonds&descAlignY=58&descSize=18" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1000&color=7FDBFF&center=true&vCenter=true&width=600&lines=CS+student+%40+UET+Lahore;Full-stack+%C2%B7+AI+%C2%B7+Cybersecurity;Building+things+that+flow+with+purpose" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1000&color=0284C7&center=true&vCenter=true&width=600&lines=Full-stack+%C2%B7+AI+%C2%B7+Cybersecurity;Building+things+that+flow+with+purpose" alt="Typing SVG" />
 
 </div>
 
 ---
 
-### 🌊 About me
+### 📌 About me
 
-> *The ocean is calm and devastating, predictable and wild, all at once. I like building the same way: with direction, depth, and room for the unexpected.*
-
-- 🎓 BSCS student at **UET New Campus, Lahore** (2024-2028)
+- 🎓 CS student exploring AI pros and cons
 - 💻 Full-stack developer with a love for AI integration
-- 🔐 Exploring cybersecurity through CTFs and certifications
-- 🏆 Hackathons · CTF competitions · MUN
+- 🔐 Exploring cybersecurity through CTFs and Hackathons
 - 🌱 Currently improving a little every day, a better version of myself each tide
 
 ---
+### 🛠️ Tech Stack
 
-### 🧭 Tech Stack
+**Languages**
 
-<div align="center">
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-![JavaScript](https://img.shields.io/badge/JavaScript-0f2027?style=for-the-badge&logo=javascript&logoColor=7FDBFF)
-![React](https://img.shields.io/badge/React-0f2027?style=for-the-badge&logo=react&logoColor=7FDBFF)
-![Node.js](https://img.shields.io/badge/Node.js-0f2027?style=for-the-badge&logo=nodedotjs&logoColor=7FDBFF)
-![Python](https://img.shields.io/badge/Python-0f2027?style=for-the-badge&logo=python&logoColor=7FDBFF)
-![MongoDB](https://img.shields.io/badge/MongoDB-0f2027?style=for-the-badge&logo=mongodb&logoColor=7FDBFF)
-![Git](https://img.shields.io/badge/Git-0f2027?style=for-the-badge&logo=git&logoColor=7FDBFF)
-![Linux](https://img.shields.io/badge/Linux-0f2027?style=for-the-badge&logo=linux&logoColor=7FDBFF)
+**Frontend**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+**Backend & Databases**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white)
+
+**Cloud & DevOps**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+**🎨 Tools & Design**
+
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+---
+
+
+
+### ✨ Featured Projects
+
 
 </div>
 
+- 🩺 **[ClinicaRead](https://github.com/wajeehajaved01/ClinicaRead)** — Healthcare AI 
+- 🛡️ **[BaitBreaker](https://github.com/wajeehajaved01/BaitBreaker)** — Cybersecurity 
+- 💬 **[PingRoom](https://github.com/wajeehajaved01/PingRoom)** — Networking
+- 📦 **[DispatchCore](https://github.com/wajeehajaved01/DispatchCore)** — Systems & DSA
 ---
+### 🔝 Top Contributed Repo
 
-### 🚢 Voyages (Featured Projects)
-
-| Project | What it does |
-|---|---|
-| ⚖️ **[LegalEase AI](https://github.com/wajeehajaved001/REPO-NAME)** | Pakistan-focused legal document assistant, built for a hackathon |
-| 🎓 **[CCP LMS](https://github.com/wajeehajaved001/REPO-NAME)** | Courses/LMS system for the Cyber Community Pakistan platform |
-| 🚗 **[RideUET Connect](https://github.com/wajeehajaved001/REPO-NAME)** | Add a one-line description here |
-
----
-
-### ⚓ Where I've sailed
-
-- **Full Stack Developer Intern**, DevelopersHub Corporation
-- **Full-Stack Developer Intern**, Spurvance Labs (built LMS and CTF modules for Cyber Community Pakistan)
+*Will add soon.*
 
 ---
 
@@ -66,17 +90,16 @@
 
 ---
 
+
 ### 📡 Send a signal
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0f2027?style=for-the-badge&logo=linkedin&logoColor=7FDBFF)](https://linkedin.com/in/YOUR-USERNAME)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0f2027?style=for-the-badge&logo=linkedin&logoColor=7FDBFF)](https://linkedin.com/in/wajeeha-javed001)
 [![GitHub](https://img.shields.io/badge/GitHub-0f2027?style=for-the-badge&logo=github&logoColor=7FDBFF)](https://github.com/wajeehajaved001)
-[![Topmate](https://img.shields.io/badge/Topmate-0f2027?style=for-the-badge&logoColor=7FDBFF)](https://topmate.io/YOUR-USERNAME)
+[![Topmate](https://img.shields.io/badge/Topmate-0f2027?style=for-the-badge&logoColor=7FDBFF)](https://topmate.io/wajeeha_javed/)
 
-<br/>
 
-*"Be like water: calm when you need to be, unstoppable when you must."* 🌊
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%"/>
 
